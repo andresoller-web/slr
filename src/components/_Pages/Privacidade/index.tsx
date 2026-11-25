@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-// Texto da política enviado pela Plataforma SLR (Laura) em 24/11/2026.
+// Texto da política enviado pela Plataforma SLR (Laura) em 25/11/2026 (versão final).
 // Para atualizar: edite as seções abaixo e a data em "Última atualização".
 
 function Section({ title, children }: { title: string; children: ReactNode }) {
@@ -25,7 +25,7 @@ export default function Privacidade() {
             Política de Privacidade
           </h1>
           <p className="text-sm text-neutral-500">
-            Última atualização: 24 de novembro de 2026
+            Última atualização: 25 de novembro de 2026
           </p>
           <P>
             A SLR Engenharia (SLR Construções e Incorporações Ltda.), com sede
@@ -40,10 +40,23 @@ export default function Privacidade() {
 
         <Section title="1. Dados que coletamos">
           <P>
-            <strong>Quando você preenche um formulário</strong> (contato,
-            orçamento ou pop-up): nome, e-mail, telefone, empresa, cargo e a
-            mensagem que você escrever, junto com o seu consentimento.
+            <strong>Quando você preenche um formulário:</strong>
           </P>
+          <ul className="list-disc pl-6 flex flex-col gap-1 text-base leading-relaxed text-neutral-700">
+            <li>contato e orçamento: nome, empresa, e-mail, telefone e cidade;</li>
+            <li>
+              pop-up: nome, empresa, e-mail, telefone, tipo de obra, mensagem e
+              as autorizações de contato que você marcar;
+            </li>
+            <li>
+              trabalhe conosco: nome, e-mail, telefone, mensagem e currículo
+              (arquivo);
+            </li>
+            <li>
+              cadastro de fornecedor: nome, e-mail, telefone, mensagem e
+              portfólio.
+            </li>
+          </ul>
           <P>
             <strong>Quando você navega no site:</strong> página visitada,
             página de origem, parâmetros de campanha (UTM), tipo de código de
@@ -88,11 +101,21 @@ export default function Privacidade() {
 
         <Section title="3. Para que usamos os dados">
           <ul className="list-disc pl-6 flex flex-col gap-1 text-base leading-relaxed text-neutral-700">
-            <li>responder ao seu contato e enviar propostas;</li>
+            <li>
+              responder ao seu contato e enviar propostas: os dados de um
+              formulário são usados para responder ao seu pedido;
+            </li>
             <li>
               apresentar nossos serviços de obras para empresas (e-mail,
-              telefone e WhatsApp);
+              telefone e WhatsApp): para quem preencheu um formulário, só se
+              você marcou a autorização de contato; para contatos comerciais
+              B2B, por legítimo interesse, sempre com opção de saída;
             </li>
+            <li>
+              avaliar candidaturas enviadas pelo &quot;Trabalhe conosco&quot; e
+              conduzir processos seletivos;
+            </li>
+            <li>cadastrar fornecedores e convidá-los para cotações;</li>
             <li>
               entender quais páginas e campanhas trazem interessados, para
               melhorar o site e os anúncios;
@@ -131,10 +154,13 @@ export default function Privacidade() {
         <Section title="6. Por quanto tempo guardamos">
           <P>
             Pelo tempo necessário para as finalidades acima ou enquanto durar a
-            relação comercial. Depois disso, pelo prazo exigido por lei. Dados
-            de quem pediu para não ser contatado ficam guardados apenas o
-            mínimo necessário para garantir que o pedido continue sendo
-            respeitado.
+            relação comercial. Depois disso, pelo prazo exigido por lei.{" "}
+            <strong>Currículos</strong> ficam guardados por até 12 meses a
+            partir do envio e depois são apagados (antes disso, se o candidato
+            pedir). <strong>Cadastros de fornecedores</strong> ficam guardados
+            enquanto o cadastro estiver ativo. Dados de quem pediu para não ser
+            contatado ficam guardados apenas o mínimo necessário para garantir
+            que o pedido continue sendo respeitado.
           </P>
         </Section>
 
@@ -145,10 +171,10 @@ export default function Privacidade() {
             informação sobre compartilhamento e revogação do consentimento
             (art. 18 da LGPD). Para isso, escreva para{" "}
             <a
-              href="mailto:contato@slrengenharia.com?subject=Privacidade"
+              href="mailto:comercial@slrengenharia.com?subject=Privacidade"
               className="font-bold underline"
             >
-              contato@slrengenharia.com
+              comercial@slrengenharia.com
             </a>{" "}
             com o assunto &quot;Privacidade&quot;. Respondemos em até 15 dias.
             Você também pode reclamar à Autoridade Nacional de Proteção de
