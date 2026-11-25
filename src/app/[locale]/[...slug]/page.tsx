@@ -1,6 +1,7 @@
 import Atuacao from "@/components/_Pages/Atuacao";
 import Cases from "@/components/_Pages/Cases";
 import Contact from "@/components/_Pages/Contact";
+import Privacidade from "@/components/_Pages/Privacidade";
 import QuemSomos from "@/components/_Pages/Quem-Somos";
 import { getLocale } from "next-intl/server";
 
@@ -31,6 +32,11 @@ export default async function Page({
       "pt-br": "contato",
       en: "contact",
       es: "contacto",
+    },
+    privacy: {
+      "pt-br": "politica-de-privacidade",
+      en: "privacy-policy",
+      es: "politica-de-privacidad",
     },
   };
 
@@ -68,6 +74,19 @@ export default async function Page({
     return (
       <main>
         <Cases />
+      </main>
+    );
+  }
+
+  // Política de Privacidade (o texto é o mesmo, em português, nos três idiomas)
+  if (
+    finalUrl === "politica-de-privacidade" ||
+    finalUrl === "privacy-policy" ||
+    finalUrl === "politica-de-privacidad"
+  ) {
+    return (
+      <main>
+        <Privacidade />
       </main>
     );
   }

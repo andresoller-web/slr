@@ -28,6 +28,11 @@ export const routing = defineRouting({
       en: "/contact",
       es: "/contacto",
     },
+    "/privacy": {
+      "pt-br": "/politica-de-privacidade",
+      en: "/privacy-policy",
+      es: "/politica-de-privacidad",
+    },
   },
 });
 

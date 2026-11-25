@@ -41,6 +41,9 @@ export default function Footer() {
             <Link href="/contact" className="text-sm font-normal">
               {t("links.link5")}
             </Link>
+            <Link href="/privacy" className="text-sm font-normal">
+              {t("links.link6")}
+            </Link>
           </div>
           <div className="flex flex-col gap-3">
             <h2 className="text-lg font-bold text-yellow-500">
